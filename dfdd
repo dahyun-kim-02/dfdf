@@ -1,0 +1,20 @@
+# Problem description:
+# Simulate an isothermal Continuous Stirred Tank Reactor (CSTR) for a single reaction A → B.
+# Compute the concentration of reactant C_A(t) over time using the RK4 numerical integration method.
+#
+# Given parameters:
+#   - Initial concentration: C_A(0) = 0 mol/L
+#   - Inlet concentration: C_A0 = 2 mol/L
+#   - Flow rate per volume: F/V = 0.5 s^-1
+#   - Reaction rate constant: k = 1 s^-1
+#
+# Simulation setup:
+#   - Time range: 0 to 20 seconds
+#   - Time step: Δt = 0.1 s
+#
+# Task:
+#   - Use the RK4 method to integrate the differential equation.
+#   - Plot the result (C_A vs. t).
+#   - Compare the steady-state concentration C_A,ss analytically and numerically.
+
+# Write the Python code below:
